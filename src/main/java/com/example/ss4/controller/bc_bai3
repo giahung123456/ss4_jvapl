@@ -1,0 +1,11 @@
+ Số 5:
+
+Cách A -> nằm trong URI Path
+Cách B -> nằm trong Query String
+
+ Để lấy 1 đối tượng cụ thể theo ID: Nên dùng Cách A (@PathVariable)
+
+
+ Vì: ID là định danh duy nhất → phải nằm trong path
+
+http://localhost:8080/bai3/orders/5
